@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+node_modules/
+dist/
+build/
+.pytest_cache/
+*.db
+data/fizmatmod.db
+web/dist/
+playwright-report/
+test-results/
+.DS_Store

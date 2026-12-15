@@ -1,0 +1,313 @@
+{
+  "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+  ],
+  "rows": [
+    {
+      "incidents": 2,
+      "month": "2026-01",
+      "shockwave_magnitude": 0.0,
+      "team": "platform"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-02",
+      "shockwave_magnitude": 0.0,
+      "team": "platform"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-03",
+      "shockwave_magnitude": 0.0,
+      "team": "platform"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-04",
+      "shockwave_magnitude": 0.0,
+      "team": "platform"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-05",
+      "shockwave_magnitude": 0.0,
+      "team": "platform"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-06",
+      "shockwave_magnitude": 0.0,
+      "team": "platform"
+    },
+    {
+      "incidents": 8,
+      "month": "2026-07",
+      "shockwave_magnitude": 2.6,
+      "team": "platform"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-08",
+      "shockwave_magnitude": 0.0,
+      "team": "platform"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-09",
+      "shockwave_magnitude": 0.0,
+      "team": "platform"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-10",
+      "shockwave_magnitude": 0.0,
+      "team": "platform"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-11",
+      "shockwave_magnitude": 0.0,
+      "team": "platform"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-12",
+      "shockwave_magnitude": 0.0,
+      "team": "platform"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-01",
+      "shockwave_magnitude": 0.0,
+      "team": "api-gateway"
+    },
+    {
+      "incidents": 1,
+      "month": "2026-02",
+      "shockwave_magnitude": 0.0,
+      "team": "api-gateway"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-03",
+      "shockwave_magnitude": 0.0,
+      "team": "api-gateway"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-04",
+      "shockwave_magnitude": 0.0,
+      "team": "api-gateway"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-05",
+      "shockwave_magnitude": 0.0,
+      "team": "api-gateway"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-06",
+      "shockwave_magnitude": 0.0,
+      "team": "api-gateway"
+    },
+    {
+      "incidents": 7,
+      "month": "2026-07",
+      "shockwave_magnitude": 2.6,
+      "team": "api-gateway"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-08",
+      "shockwave_magnitude": 0.0,
+      "team": "api-gateway"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-09",
+      "shockwave_magnitude": 0.0,
+      "team": "api-gateway"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-10",
+      "shockwave_magnitude": 0.0,
+      "team": "api-gateway"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-11",
+      "shockwave_magnitude": 0.0,
+      "team": "api-gateway"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-12",
+      "shockwave_magnitude": 0.0,
+      "team": "api-gateway"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-01",
+      "shockwave_magnitude": 0.0,
+      "team": "web-frontend"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-02",
+      "shockwave_magnitude": 0.0,
+      "team": "web-frontend"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-03",
+      "shockwave_magnitude": 0.0,
+      "team": "web-frontend"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-04",
+      "shockwave_magnitude": 0.0,
+      "team": "web-frontend"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-05",
+      "shockwave_magnitude": 0.0,
+      "team": "web-frontend"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-06",
+      "shockwave_magnitude": 0.0,
+      "team": "web-frontend"
+    },
+    {
+      "incidents": 13,
+      "month": "2026-07",
+      "shockwave_magnitude": 2.6,
+      "team": "web-frontend"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-08",
+      "shockwave_magnitude": 0.0,
+      "team": "web-frontend"
+    },
+    {
+      "incidents": 4,
+      "month": "2026-09",
+      "shockwave_magnitude": 0.0,
+      "team": "web-frontend"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-10",
+      "shockwave_magnitude": 0.0,
+      "team": "web-frontend"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-11",
+      "shockwave_magnitude": 0.0,
+      "team": "web-frontend"
+    },
+    {
+      "incidents": 3,
+      "month": "2026-12",
+      "shockwave_magnitude": 0.0,
+      "team": "web-frontend"
+    },
+    {
+      "incidents": 1,
+      "month": "2026-01",
+      "shockwave_magnitude": 0.0,
+      "team": "data-pipeline"
+    },
+    {
+      "incidents": 1,
+      "month": "2026-02",
+      "shockwave_magnitude": 0.0,
+      "team": "data-pipeline"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-03",
+      "shockwave_magnitude": 0.0,
+      "team": "data-pipeline"
+    },
+    {
+      "incidents": 1,
+      "month": "2026-04",
+      "shockwave_magnitude": 0.0,
+      "team": "data-pipeline"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-05",
+      "shockwave_magnitude": 0.0,
+      "team": "data-pipeline"
+    },
+    {
+      "incidents": 1,
+      "month": "2026-06",
+      "shockwave_magnitude": 0.0,
+      "team": "data-pipeline"
+    },
+    {
+      "incidents": 6,
+      "month": "2026-07",
+      "shockwave_magnitude": 2.6,
+      "team": "data-pipeline"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-08",
+      "shockwave_magnitude": 0.0,
+      "team": "data-pipeline"
+    },
+    {
+      "incidents": 1,
+      "month": "2026-09",
+      "shockwave_magnitude": 0.0,
+      "team": "data-pipeline"
+    },
+    {
+      "incidents": 1,
+      "month": "2026-10",
+      "shockwave_magnitude": 0.0,
+      "team": "data-pipeline"
+    },
+    {
+      "incidents": 1,
+      "month": "2026-11",
+      "shockwave_magnitude": 0.0,
+      "team": "data-pipeline"
+    },
+    {
+      "incidents": 2,
+      "month": "2026-12",
+      "shockwave_magnitude": 0.0,
+      "team": "data-pipeline"
+    }
+  ],
+  "seed": 42,
+  "teams": [
+    "platform",
+    "api-gateway",
+    "web-frontend",
+    "data-pipeline"
+  ]
+}

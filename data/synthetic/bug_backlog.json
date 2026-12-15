@@ -1,0 +1,265 @@
+{
+  "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+  ],
+  "rows": [
+    {
+      "bug_backlog": 6,
+      "month": "2026-01",
+      "team": "platform"
+    },
+    {
+      "bug_backlog": 7,
+      "month": "2026-02",
+      "team": "platform"
+    },
+    {
+      "bug_backlog": 8,
+      "month": "2026-03",
+      "team": "platform"
+    },
+    {
+      "bug_backlog": 7,
+      "month": "2026-04",
+      "team": "platform"
+    },
+    {
+      "bug_backlog": 7,
+      "month": "2026-05",
+      "team": "platform"
+    },
+    {
+      "bug_backlog": 7,
+      "month": "2026-06",
+      "team": "platform"
+    },
+    {
+      "bug_backlog": 33,
+      "month": "2026-07",
+      "team": "platform"
+    },
+    {
+      "bug_backlog": 7,
+      "month": "2026-08",
+      "team": "platform"
+    },
+    {
+      "bug_backlog": 10,
+      "month": "2026-09",
+      "team": "platform"
+    },
+    {
+      "bug_backlog": 10,
+      "month": "2026-10",
+      "team": "platform"
+    },
+    {
+      "bug_backlog": 8,
+      "month": "2026-11",
+      "team": "platform"
+    },
+    {
+      "bug_backlog": 10,
+      "month": "2026-12",
+      "team": "platform"
+    },
+    {
+      "bug_backlog": 5,
+      "month": "2026-01",
+      "team": "api-gateway"
+    },
+    {
+      "bug_backlog": 5,
+      "month": "2026-02",
+      "team": "api-gateway"
+    },
+    {
+      "bug_backlog": 5,
+      "month": "2026-03",
+      "team": "api-gateway"
+    },
+    {
+      "bug_backlog": 5,
+      "month": "2026-04",
+      "team": "api-gateway"
+    },
+    {
+      "bug_backlog": 6,
+      "month": "2026-05",
+      "team": "api-gateway"
+    },
+    {
+      "bug_backlog": 5,
+      "month": "2026-06",
+      "team": "api-gateway"
+    },
+    {
+      "bug_backlog": 20,
+      "month": "2026-07",
+      "team": "api-gateway"
+    },
+    {
+      "bug_backlog": 7,
+      "month": "2026-08",
+      "team": "api-gateway"
+    },
+    {
+      "bug_backlog": 8,
+      "month": "2026-09",
+      "team": "api-gateway"
+    },
+    {
+      "bug_backlog": 8,
+      "month": "2026-10",
+      "team": "api-gateway"
+    },
+    {
+      "bug_backlog": 9,
+      "month": "2026-11",
+      "team": "api-gateway"
+    },
+    {
+      "bug_backlog": 7,
+      "month": "2026-12",
+      "team": "api-gateway"
+    },
+    {
+      "bug_backlog": 8,
+      "month": "2026-01",
+      "team": "web-frontend"
+    },
+    {
+      "bug_backlog": 7,
+      "month": "2026-02",
+      "team": "web-frontend"
+    },
+    {
+      "bug_backlog": 9,
+      "month": "2026-03",
+      "team": "web-frontend"
+    },
+    {
+      "bug_backlog": 10,
+      "month": "2026-04",
+      "team": "web-frontend"
+    },
+    {
+      "bug_backlog": 8,
+      "month": "2026-05",
+      "team": "web-frontend"
+    },
+    {
+      "bug_backlog": 10,
+      "month": "2026-06",
+      "team": "web-frontend"
+    },
+    {
+      "bug_backlog": 30,
+      "month": "2026-07",
+      "team": "web-frontend"
+    },
+    {
+      "bug_backlog": 9,
+      "month": "2026-08",
+      "team": "web-frontend"
+    },
+    {
+      "bug_backlog": 12,
+      "month": "2026-09",
+      "team": "web-frontend"
+    },
+    {
+      "bug_backlog": 9,
+      "month": "2026-10",
+      "team": "web-frontend"
+    },
+    {
+      "bug_backlog": 11,
+      "month": "2026-11",
+      "team": "web-frontend"
+    },
+    {
+      "bug_backlog": 15,
+      "month": "2026-12",
+      "team": "web-frontend"
+    },
+    {
+      "bug_backlog": 5,
+      "month": "2026-01",
+      "team": "data-pipeline"
+    },
+    {
+      "bug_backlog": 4,
+      "month": "2026-02",
+      "team": "data-pipeline"
+    },
+    {
+      "bug_backlog": 5,
+      "month": "2026-03",
+      "team": "data-pipeline"
+    },
+    {
+      "bug_backlog": 5,
+      "month": "2026-04",
+      "team": "data-pipeline"
+    },
+    {
+      "bug_backlog": 4,
+      "month": "2026-05",
+      "team": "data-pipeline"
+    },
+    {
+      "bug_backlog": 4,
+      "month": "2026-06",
+      "team": "data-pipeline"
+    },
+    {
+      "bug_backlog": 16,
+      "month": "2026-07",
+      "team": "data-pipeline"
+    },
+    {
+      "bug_backlog": 6,
+      "month": "2026-08",
+      "team": "data-pipeline"
+    },
+    {
+      "bug_backlog": 7,
+      "month": "2026-09",
+      "team": "data-pipeline"
+    },
+    {
+      "bug_backlog": 6,
+      "month": "2026-10",
+      "team": "data-pipeline"
+    },
+    {
+      "bug_backlog": 6,
+      "month": "2026-11",
+      "team": "data-pipeline"
+    },
+    {
+      "bug_backlog": 7,
+      "month": "2026-12",
+      "team": "data-pipeline"
+    }
+  ],
+  "seed": 42,
+  "teams": [
+    "platform",
+    "api-gateway",
+    "web-frontend",
+    "data-pipeline"
+  ]
+}

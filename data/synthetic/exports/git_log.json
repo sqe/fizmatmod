@@ -1,0 +1,1053 @@
+{
+  "commits": [
+    {
+      "author_email": "synthetic-1.1@example.invalid",
+      "author_name": "Synthetic Author 1.1",
+      "date": "2026-01-21T12:00:00Z",
+      "hash": "6734fccbe6ad8776fa578e3b120791551184e087",
+      "message": "platform: synthetic commit 1.1",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.2@example.invalid",
+      "author_name": "Synthetic Author 1.2",
+      "date": "2026-01-08T12:00:00Z",
+      "hash": "52da239b03c2e7eedb2324deefc6dbc00c3b659a",
+      "message": "platform: synthetic commit 1.2",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.1@example.invalid",
+      "author_name": "Synthetic Author 1.1",
+      "date": "2026-02-21T12:00:00Z",
+      "hash": "ceb2f087e169723f72ffc84495e7953c45e19cfe",
+      "message": "platform: synthetic commit 2.1",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.2@example.invalid",
+      "author_name": "Synthetic Author 1.2",
+      "date": "2026-02-02T12:00:00Z",
+      "hash": "fe5c42d785a60ad1fe6c8af51581f31ad1a9b2e1",
+      "message": "platform: synthetic commit 2.2",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.3@example.invalid",
+      "author_name": "Synthetic Author 1.3",
+      "date": "2026-02-23T12:00:00Z",
+      "hash": "0831b579f9cd2c98bfc89c5b179c6b25f6a83a31",
+      "message": "platform: synthetic commit 2.3",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.1@example.invalid",
+      "author_name": "Synthetic Author 1.1",
+      "date": "2026-03-20T12:00:00Z",
+      "hash": "1c35532779ffa574bec1901d6d0f508ad6f46905",
+      "message": "platform: synthetic commit 3.1",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.2@example.invalid",
+      "author_name": "Synthetic Author 1.2",
+      "date": "2026-03-12T12:00:00Z",
+      "hash": "be642e0e0dd8df31ae4db52c5d07bcd43670aa0d",
+      "message": "platform: synthetic commit 3.2",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.3@example.invalid",
+      "author_name": "Synthetic Author 1.3",
+      "date": "2026-03-23T12:00:00Z",
+      "hash": "7d335597d7481884a64e43ae390c98cd32f7c464",
+      "message": "platform: synthetic commit 3.3",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.1@example.invalid",
+      "author_name": "Synthetic Author 1.1",
+      "date": "2026-04-16T12:00:00Z",
+      "hash": "fb249de3d64f9b3cc8c8623a3addd73ff2387fa4",
+      "message": "platform: synthetic commit 4.1",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.2@example.invalid",
+      "author_name": "Synthetic Author 1.2",
+      "date": "2026-04-11T12:00:00Z",
+      "hash": "4a3ce7f2a02c906ab661434802eb9b0c0abacf01",
+      "message": "platform: synthetic commit 4.2",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.1@example.invalid",
+      "author_name": "Synthetic Author 1.1",
+      "date": "2026-05-17T12:00:00Z",
+      "hash": "e524c5fa452719526e9151cd433c519411d78bc7",
+      "message": "platform: synthetic commit 5.1",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.2@example.invalid",
+      "author_name": "Synthetic Author 1.2",
+      "date": "2026-05-23T12:00:00Z",
+      "hash": "b2c879a457cbc49d1a4e6cc765eb31bd76037222",
+      "message": "platform: synthetic commit 5.2",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.1@example.invalid",
+      "author_name": "Synthetic Author 1.1",
+      "date": "2026-06-17T12:00:00Z",
+      "hash": "d2dcc723cba1016f3f2a567a315a452afc42b96a",
+      "message": "platform: synthetic commit 6.1",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.2@example.invalid",
+      "author_name": "Synthetic Author 1.2",
+      "date": "2026-06-20T12:00:00Z",
+      "hash": "20b4893b8eb196560541155e2b364b8145e5cb5d",
+      "message": "platform: synthetic commit 6.2",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.1@example.invalid",
+      "author_name": "Synthetic Author 1.1",
+      "date": "2026-07-15T12:00:00Z",
+      "hash": "c23cacda21f21c7bafbc31c5dc7a0f548222e375",
+      "message": "platform: synthetic commit 7.1",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.2@example.invalid",
+      "author_name": "Synthetic Author 1.2",
+      "date": "2026-07-22T12:00:00Z",
+      "hash": "d2dee2f59b423bd9bcae3f7dc5f60fa7b2a2cd33",
+      "message": "platform: synthetic commit 7.2",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.3@example.invalid",
+      "author_name": "Synthetic Author 1.3",
+      "date": "2026-07-08T12:00:00Z",
+      "hash": "45e5938db17c60883a282bc4c6e306a2d8338d12",
+      "message": "platform: synthetic commit 7.3",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.4@example.invalid",
+      "author_name": "Synthetic Author 1.4",
+      "date": "2026-07-19T12:00:00Z",
+      "hash": "44743d2d52f521bcb267ff0894c9d0336c28f298",
+      "message": "platform: synthetic commit 7.4",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.1@example.invalid",
+      "author_name": "Synthetic Author 1.1",
+      "date": "2026-08-22T12:00:00Z",
+      "hash": "13d331b9852a2d239e87bef5002d79f559815d2b",
+      "message": "platform: synthetic commit 8.1",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.2@example.invalid",
+      "author_name": "Synthetic Author 1.2",
+      "date": "2026-08-22T12:00:00Z",
+      "hash": "bf9c1e68398bfb97e3baf771a60d5ac8b61925ff",
+      "message": "platform: synthetic commit 8.2",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.3@example.invalid",
+      "author_name": "Synthetic Author 1.3",
+      "date": "2026-08-16T12:00:00Z",
+      "hash": "a35b6eee5fd42ef25026111742bbdd409697cbb8",
+      "message": "platform: synthetic commit 8.3",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.4@example.invalid",
+      "author_name": "Synthetic Author 1.4",
+      "date": "2026-08-05T12:00:00Z",
+      "hash": "2661d60ceb245518039842850a09bd9da0a7ef2a",
+      "message": "platform: synthetic commit 8.4",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.1@example.invalid",
+      "author_name": "Synthetic Author 1.1",
+      "date": "2026-09-14T12:00:00Z",
+      "hash": "11be4dbab87b90c33ad68ceb3e4d9bcc9b648884",
+      "message": "platform: synthetic commit 9.1",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.2@example.invalid",
+      "author_name": "Synthetic Author 1.2",
+      "date": "2026-09-04T12:00:00Z",
+      "hash": "eb65573caef47e995f619e23797f65ee0fd254d8",
+      "message": "platform: synthetic commit 9.2",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.3@example.invalid",
+      "author_name": "Synthetic Author 1.3",
+      "date": "2026-09-18T12:00:00Z",
+      "hash": "966734c9d17ffa1dc836a2b8091974166c3efa7c",
+      "message": "platform: synthetic commit 9.3",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.1@example.invalid",
+      "author_name": "Synthetic Author 1.1",
+      "date": "2026-10-05T12:00:00Z",
+      "hash": "2dbb93cb25b03b5d020d3e8877237f500de32150",
+      "message": "platform: synthetic commit 10.1",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.2@example.invalid",
+      "author_name": "Synthetic Author 1.2",
+      "date": "2026-10-12T12:00:00Z",
+      "hash": "c89a17f68f21d525c20e1516a80ca6efc857158e",
+      "message": "platform: synthetic commit 10.2",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.1@example.invalid",
+      "author_name": "Synthetic Author 1.1",
+      "date": "2026-11-26T12:00:00Z",
+      "hash": "791ae4a68ae293fc488240018422bfb76988a9d8",
+      "message": "platform: synthetic commit 11.1",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.2@example.invalid",
+      "author_name": "Synthetic Author 1.2",
+      "date": "2026-11-18T12:00:00Z",
+      "hash": "0d667e6cae9c541ef61a5e454093bcd9ca57c0e0",
+      "message": "platform: synthetic commit 11.2",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.3@example.invalid",
+      "author_name": "Synthetic Author 1.3",
+      "date": "2026-11-19T12:00:00Z",
+      "hash": "c3eb6b1f5542361fd77c697a871398962cf74908",
+      "message": "platform: synthetic commit 11.3",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.1@example.invalid",
+      "author_name": "Synthetic Author 1.1",
+      "date": "2026-12-03T12:00:00Z",
+      "hash": "7c60fb8310021feb4162fcbccae202c889ad7e8b",
+      "message": "platform: synthetic commit 12.1",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-1.2@example.invalid",
+      "author_name": "Synthetic Author 1.2",
+      "date": "2026-12-08T12:00:00Z",
+      "hash": "dec11364d0a93dff8cca4e0bb74013e19d1b3baf",
+      "message": "platform: synthetic commit 12.2",
+      "team": "platform"
+    },
+    {
+      "author_email": "synthetic-2.1@example.invalid",
+      "author_name": "Synthetic Author 2.1",
+      "date": "2026-01-22T12:00:00Z",
+      "hash": "59e8a63d55f70a74e4149d242a76b6da8543dac6",
+      "message": "api-gateway: synthetic commit 1.1",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.2@example.invalid",
+      "author_name": "Synthetic Author 2.2",
+      "date": "2026-01-25T12:00:00Z",
+      "hash": "2183bd326907bb033c961fe9c6e6f5496d3f01a8",
+      "message": "api-gateway: synthetic commit 1.2",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.1@example.invalid",
+      "author_name": "Synthetic Author 2.1",
+      "date": "2026-02-07T12:00:00Z",
+      "hash": "75e92dcd8e7b93f632cc113df73bad49a1db72d9",
+      "message": "api-gateway: synthetic commit 2.1",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.2@example.invalid",
+      "author_name": "Synthetic Author 2.2",
+      "date": "2026-02-04T12:00:00Z",
+      "hash": "9fc0a60eaa1c4cab94f70bcd13b5dbf7550084ed",
+      "message": "api-gateway: synthetic commit 2.2",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.3@example.invalid",
+      "author_name": "Synthetic Author 2.3",
+      "date": "2026-02-13T12:00:00Z",
+      "hash": "63e5a8c5add69bd82f0bb8b2b064ded121df85d6",
+      "message": "api-gateway: synthetic commit 2.3",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.4@example.invalid",
+      "author_name": "Synthetic Author 2.4",
+      "date": "2026-02-19T12:00:00Z",
+      "hash": "065b470a5627c9740efea733eb5e1d1d8dfffa1f",
+      "message": "api-gateway: synthetic commit 2.4",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.1@example.invalid",
+      "author_name": "Synthetic Author 2.1",
+      "date": "2026-03-21T12:00:00Z",
+      "hash": "0e7250454c5098197250bcb5c20ac68566b3eefa",
+      "message": "api-gateway: synthetic commit 3.1",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.2@example.invalid",
+      "author_name": "Synthetic Author 2.2",
+      "date": "2026-03-01T12:00:00Z",
+      "hash": "2b1f8e9c285c62828ebbf30d43b5f811b66cc69d",
+      "message": "api-gateway: synthetic commit 3.2",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.1@example.invalid",
+      "author_name": "Synthetic Author 2.1",
+      "date": "2026-04-16T12:00:00Z",
+      "hash": "20077b17464f2fc59f08fc2e593b5a60ad0fe3fa",
+      "message": "api-gateway: synthetic commit 4.1",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.2@example.invalid",
+      "author_name": "Synthetic Author 2.2",
+      "date": "2026-04-24T12:00:00Z",
+      "hash": "f23a647585e2028b6e87b9c8c5b7254138a8eba2",
+      "message": "api-gateway: synthetic commit 4.2",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.3@example.invalid",
+      "author_name": "Synthetic Author 2.3",
+      "date": "2026-04-15T12:00:00Z",
+      "hash": "0eab8992d5725072a1412725dbe68f3f99a82ef2",
+      "message": "api-gateway: synthetic commit 4.3",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.1@example.invalid",
+      "author_name": "Synthetic Author 2.1",
+      "date": "2026-05-13T12:00:00Z",
+      "hash": "b93f2f76b26723827b32ddb03ecc6e67e448e9e9",
+      "message": "api-gateway: synthetic commit 5.1",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.2@example.invalid",
+      "author_name": "Synthetic Author 2.2",
+      "date": "2026-05-08T12:00:00Z",
+      "hash": "cf301c21300a851e2e2031f93b0654221660a6f2",
+      "message": "api-gateway: synthetic commit 5.2",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.1@example.invalid",
+      "author_name": "Synthetic Author 2.1",
+      "date": "2026-06-06T12:00:00Z",
+      "hash": "3cc6b1f85c706c69fa1548278602a668ccc511d7",
+      "message": "api-gateway: synthetic commit 6.1",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.2@example.invalid",
+      "author_name": "Synthetic Author 2.2",
+      "date": "2026-06-01T12:00:00Z",
+      "hash": "f703fbf2003d9b96c6b5009ad99729518813a3eb",
+      "message": "api-gateway: synthetic commit 6.2",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.3@example.invalid",
+      "author_name": "Synthetic Author 2.3",
+      "date": "2026-06-07T12:00:00Z",
+      "hash": "22b9754cea431c6be3b82e7a4dc260796860de25",
+      "message": "api-gateway: synthetic commit 6.3",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.1@example.invalid",
+      "author_name": "Synthetic Author 2.1",
+      "date": "2026-07-22T12:00:00Z",
+      "hash": "22784f9650da05a74a60dc9d2069f350457f0c3f",
+      "message": "api-gateway: synthetic commit 7.1",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.2@example.invalid",
+      "author_name": "Synthetic Author 2.2",
+      "date": "2026-07-17T12:00:00Z",
+      "hash": "f050bb57f0b9948ce8d36c323f6c716e1c0a9887",
+      "message": "api-gateway: synthetic commit 7.2",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.3@example.invalid",
+      "author_name": "Synthetic Author 2.3",
+      "date": "2026-07-20T12:00:00Z",
+      "hash": "f79ec086000a545cd0a436f60ee142838ac6ecce",
+      "message": "api-gateway: synthetic commit 7.3",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.1@example.invalid",
+      "author_name": "Synthetic Author 2.1",
+      "date": "2026-08-02T12:00:00Z",
+      "hash": "01fb48622311807e1294aa0a4ac9a81d4890520e",
+      "message": "api-gateway: synthetic commit 8.1",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.2@example.invalid",
+      "author_name": "Synthetic Author 2.2",
+      "date": "2026-08-08T12:00:00Z",
+      "hash": "775c57def8dd8cd7202467d2f1b2390e4a89e013",
+      "message": "api-gateway: synthetic commit 8.2",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.3@example.invalid",
+      "author_name": "Synthetic Author 2.3",
+      "date": "2026-08-09T12:00:00Z",
+      "hash": "132eb790dc8b89551ebdd07c2c5d492ca94414bb",
+      "message": "api-gateway: synthetic commit 8.3",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.4@example.invalid",
+      "author_name": "Synthetic Author 2.4",
+      "date": "2026-08-23T12:00:00Z",
+      "hash": "b7d108119d1921bef5231de73c41c203fccdc96f",
+      "message": "api-gateway: synthetic commit 8.4",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.1@example.invalid",
+      "author_name": "Synthetic Author 2.1",
+      "date": "2026-09-09T12:00:00Z",
+      "hash": "e7be9c137ac2d6fee496177389aaa8c5471baa6c",
+      "message": "api-gateway: synthetic commit 9.1",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.2@example.invalid",
+      "author_name": "Synthetic Author 2.2",
+      "date": "2026-09-11T12:00:00Z",
+      "hash": "2b0646c510d10ab0e2fbe024f68295b4f6adc9c0",
+      "message": "api-gateway: synthetic commit 9.2",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.3@example.invalid",
+      "author_name": "Synthetic Author 2.3",
+      "date": "2026-09-06T12:00:00Z",
+      "hash": "1c5ef7ec0d4711a434ab6855040cbf024b34caac",
+      "message": "api-gateway: synthetic commit 9.3",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.4@example.invalid",
+      "author_name": "Synthetic Author 2.4",
+      "date": "2026-09-05T12:00:00Z",
+      "hash": "9ab8abc1e02f6c86cd647b77009beb29c83525b6",
+      "message": "api-gateway: synthetic commit 9.4",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.1@example.invalid",
+      "author_name": "Synthetic Author 2.1",
+      "date": "2026-10-09T12:00:00Z",
+      "hash": "cea03f24e032be807939c072fb63cbd73fa57f64",
+      "message": "api-gateway: synthetic commit 10.1",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.2@example.invalid",
+      "author_name": "Synthetic Author 2.2",
+      "date": "2026-10-13T12:00:00Z",
+      "hash": "1f1c7e14fa7ae0d575515dc10be68d0a70240c6f",
+      "message": "api-gateway: synthetic commit 10.2",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.3@example.invalid",
+      "author_name": "Synthetic Author 2.3",
+      "date": "2026-10-07T12:00:00Z",
+      "hash": "59cf2578a0133feb06819226c8976c4e8635512e",
+      "message": "api-gateway: synthetic commit 10.3",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.1@example.invalid",
+      "author_name": "Synthetic Author 2.1",
+      "date": "2026-11-18T12:00:00Z",
+      "hash": "413730d78b68f5d7e4b2a7da580339a32b5d618e",
+      "message": "api-gateway: synthetic commit 11.1",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.2@example.invalid",
+      "author_name": "Synthetic Author 2.2",
+      "date": "2026-11-02T12:00:00Z",
+      "hash": "157f2468c77092ab819960cbbc9c4dc306fc239d",
+      "message": "api-gateway: synthetic commit 11.2",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.1@example.invalid",
+      "author_name": "Synthetic Author 2.1",
+      "date": "2026-12-16T12:00:00Z",
+      "hash": "d7a7af5ebe033a8142274d6e756ad8e83e35134e",
+      "message": "api-gateway: synthetic commit 12.1",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.2@example.invalid",
+      "author_name": "Synthetic Author 2.2",
+      "date": "2026-12-14T12:00:00Z",
+      "hash": "5b35c31e9293abd99a1b5c6258f5305709103a95",
+      "message": "api-gateway: synthetic commit 12.2",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.3@example.invalid",
+      "author_name": "Synthetic Author 2.3",
+      "date": "2026-12-11T12:00:00Z",
+      "hash": "c2f914d9d18d0a883bc359845ef3df1a04bd9d05",
+      "message": "api-gateway: synthetic commit 12.3",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-2.4@example.invalid",
+      "author_name": "Synthetic Author 2.4",
+      "date": "2026-12-05T12:00:00Z",
+      "hash": "326e8aff46a4d6ea40d004a1c1387ea1a8953964",
+      "message": "api-gateway: synthetic commit 12.4",
+      "team": "api-gateway"
+    },
+    {
+      "author_email": "synthetic-3.1@example.invalid",
+      "author_name": "Synthetic Author 3.1",
+      "date": "2026-01-17T12:00:00Z",
+      "hash": "2c44d8b028b7bd7205b2966b569eba4eaab97424",
+      "message": "web-frontend: synthetic commit 1.1",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.2@example.invalid",
+      "author_name": "Synthetic Author 3.2",
+      "date": "2026-01-19T12:00:00Z",
+      "hash": "49b70791365cdf014a9e5f6aef742c477295972b",
+      "message": "web-frontend: synthetic commit 1.2",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.3@example.invalid",
+      "author_name": "Synthetic Author 3.3",
+      "date": "2026-01-17T12:00:00Z",
+      "hash": "f08a9c8660bc3ea298bba6b673a257fb6ada81cd",
+      "message": "web-frontend: synthetic commit 1.3",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.4@example.invalid",
+      "author_name": "Synthetic Author 3.4",
+      "date": "2026-01-25T12:00:00Z",
+      "hash": "7e8e07e12ed33d7af2a919fc943eedc28a4aa0a6",
+      "message": "web-frontend: synthetic commit 1.4",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.1@example.invalid",
+      "author_name": "Synthetic Author 3.1",
+      "date": "2026-02-27T12:00:00Z",
+      "hash": "bafb50a6f635988d355e26f6684173a7ca48b66a",
+      "message": "web-frontend: synthetic commit 2.1",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.2@example.invalid",
+      "author_name": "Synthetic Author 3.2",
+      "date": "2026-02-20T12:00:00Z",
+      "hash": "6bef741b244f0dfc1f666d278853c949c7dc4bd2",
+      "message": "web-frontend: synthetic commit 2.2",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.3@example.invalid",
+      "author_name": "Synthetic Author 3.3",
+      "date": "2026-02-04T12:00:00Z",
+      "hash": "b12269f8cfebfebf0bfd12a393c1b35893d73401",
+      "message": "web-frontend: synthetic commit 2.3",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.1@example.invalid",
+      "author_name": "Synthetic Author 3.1",
+      "date": "2026-03-18T12:00:00Z",
+      "hash": "63c458faa0eaed3d7d0b5d6991a9f312e0c02ecb",
+      "message": "web-frontend: synthetic commit 3.1",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.2@example.invalid",
+      "author_name": "Synthetic Author 3.2",
+      "date": "2026-03-08T12:00:00Z",
+      "hash": "40b7b6156e47d03817bd328e7f73588a4aca53cd",
+      "message": "web-frontend: synthetic commit 3.2",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.1@example.invalid",
+      "author_name": "Synthetic Author 3.1",
+      "date": "2026-04-22T12:00:00Z",
+      "hash": "25771402728f8edd6cc967bd76614bbd9f42b864",
+      "message": "web-frontend: synthetic commit 4.1",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.2@example.invalid",
+      "author_name": "Synthetic Author 3.2",
+      "date": "2026-04-17T12:00:00Z",
+      "hash": "0fd8be61bce2880c15b966e8e07e0a3c7920161a",
+      "message": "web-frontend: synthetic commit 4.2",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.3@example.invalid",
+      "author_name": "Synthetic Author 3.3",
+      "date": "2026-04-14T12:00:00Z",
+      "hash": "09b3d03b9719aedb279e997191eb2601d9cca3f3",
+      "message": "web-frontend: synthetic commit 4.3",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.4@example.invalid",
+      "author_name": "Synthetic Author 3.4",
+      "date": "2026-04-11T12:00:00Z",
+      "hash": "787b5243feb462adbc16d687e2579407e83f78c2",
+      "message": "web-frontend: synthetic commit 4.4",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.1@example.invalid",
+      "author_name": "Synthetic Author 3.1",
+      "date": "2026-05-08T12:00:00Z",
+      "hash": "effbaab55b3a1f97a1d1ef7241dd9d65725d531d",
+      "message": "web-frontend: synthetic commit 5.1",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.2@example.invalid",
+      "author_name": "Synthetic Author 3.2",
+      "date": "2026-05-03T12:00:00Z",
+      "hash": "c3dbb68cb76ff5e2d38fc8ddb82306302318e8ad",
+      "message": "web-frontend: synthetic commit 5.2",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.1@example.invalid",
+      "author_name": "Synthetic Author 3.1",
+      "date": "2026-06-19T12:00:00Z",
+      "hash": "37468d1e89ce2a930cfaca2fc36761ffc76d0ddb",
+      "message": "web-frontend: synthetic commit 6.1",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.2@example.invalid",
+      "author_name": "Synthetic Author 3.2",
+      "date": "2026-06-25T12:00:00Z",
+      "hash": "d73f15bc63de5f984c326f0f064d726450d9ec7e",
+      "message": "web-frontend: synthetic commit 6.2",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.1@example.invalid",
+      "author_name": "Synthetic Author 3.1",
+      "date": "2026-07-13T12:00:00Z",
+      "hash": "2e82d259f1e5b433d6fe078ef4f085046a99434d",
+      "message": "web-frontend: synthetic commit 7.1",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.2@example.invalid",
+      "author_name": "Synthetic Author 3.2",
+      "date": "2026-07-12T12:00:00Z",
+      "hash": "db9e90f6153b71a28dd276e1ca03e25727312073",
+      "message": "web-frontend: synthetic commit 7.2",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.1@example.invalid",
+      "author_name": "Synthetic Author 3.1",
+      "date": "2026-08-17T12:00:00Z",
+      "hash": "71119087f1ebe6fb938c08be3e5a3337030d3b97",
+      "message": "web-frontend: synthetic commit 8.1",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.2@example.invalid",
+      "author_name": "Synthetic Author 3.2",
+      "date": "2026-08-09T12:00:00Z",
+      "hash": "c0ca47a7a61567062662a44c6ef9c7da368fca3d",
+      "message": "web-frontend: synthetic commit 8.2",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.1@example.invalid",
+      "author_name": "Synthetic Author 3.1",
+      "date": "2026-09-13T12:00:00Z",
+      "hash": "0fa9c39563b2a8c88b5089a2f3143a701b5668dc",
+      "message": "web-frontend: synthetic commit 9.1",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.2@example.invalid",
+      "author_name": "Synthetic Author 3.2",
+      "date": "2026-09-22T12:00:00Z",
+      "hash": "5ee82ef318c6a4fe5f19ca96956bb2ac011a7341",
+      "message": "web-frontend: synthetic commit 9.2",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.3@example.invalid",
+      "author_name": "Synthetic Author 3.3",
+      "date": "2026-09-05T12:00:00Z",
+      "hash": "d777edabe4c60de773a75a44cd7c9fc933ff6378",
+      "message": "web-frontend: synthetic commit 9.3",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.4@example.invalid",
+      "author_name": "Synthetic Author 3.4",
+      "date": "2026-09-18T12:00:00Z",
+      "hash": "888ad32bd46bea8faa72c75149bc151ac375596d",
+      "message": "web-frontend: synthetic commit 9.4",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.1@example.invalid",
+      "author_name": "Synthetic Author 3.1",
+      "date": "2026-10-16T12:00:00Z",
+      "hash": "47625e1adfad2c4bd228840ae09f1e0db138fe3e",
+      "message": "web-frontend: synthetic commit 10.1",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.2@example.invalid",
+      "author_name": "Synthetic Author 3.2",
+      "date": "2026-10-22T12:00:00Z",
+      "hash": "3e9ac61070d10efc589a827484618b4384541e84",
+      "message": "web-frontend: synthetic commit 10.2",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.3@example.invalid",
+      "author_name": "Synthetic Author 3.3",
+      "date": "2026-10-18T12:00:00Z",
+      "hash": "8c9504500edb290c06bf0b0d48bf1bda7bd7911c",
+      "message": "web-frontend: synthetic commit 10.3",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.4@example.invalid",
+      "author_name": "Synthetic Author 3.4",
+      "date": "2026-10-13T12:00:00Z",
+      "hash": "00e16e62ce5c0bc7e4ca7e0f93b5d5e5d58fbcb2",
+      "message": "web-frontend: synthetic commit 10.4",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.1@example.invalid",
+      "author_name": "Synthetic Author 3.1",
+      "date": "2026-11-05T12:00:00Z",
+      "hash": "0dd66c001cfa3c4ad2a4b01c47f32e6a7123dedc",
+      "message": "web-frontend: synthetic commit 11.1",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.2@example.invalid",
+      "author_name": "Synthetic Author 3.2",
+      "date": "2026-11-01T12:00:00Z",
+      "hash": "5bcf5000fca9701c7e41178261cb5b46e500507d",
+      "message": "web-frontend: synthetic commit 11.2",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.1@example.invalid",
+      "author_name": "Synthetic Author 3.1",
+      "date": "2026-12-19T12:00:00Z",
+      "hash": "e265f398335b133ea34707eaeb53d87abb71ffdc",
+      "message": "web-frontend: synthetic commit 12.1",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-3.2@example.invalid",
+      "author_name": "Synthetic Author 3.2",
+      "date": "2026-12-26T12:00:00Z",
+      "hash": "a1965655cbc76e3a062073befb18ab549cb8323f",
+      "message": "web-frontend: synthetic commit 12.2",
+      "team": "web-frontend"
+    },
+    {
+      "author_email": "synthetic-4.1@example.invalid",
+      "author_name": "Synthetic Author 4.1",
+      "date": "2026-01-26T12:00:00Z",
+      "hash": "5f6d61231d8c43052fff37ebcb7efe165cd95e02",
+      "message": "data-pipeline: synthetic commit 1.1",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.2@example.invalid",
+      "author_name": "Synthetic Author 4.2",
+      "date": "2026-01-20T12:00:00Z",
+      "hash": "72de3530fcee09d140320208a9734f277936521c",
+      "message": "data-pipeline: synthetic commit 1.2",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.1@example.invalid",
+      "author_name": "Synthetic Author 4.1",
+      "date": "2026-02-27T12:00:00Z",
+      "hash": "a4967e9e99e833759e8ea929c05f8ee58339dfc5",
+      "message": "data-pipeline: synthetic commit 2.1",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.2@example.invalid",
+      "author_name": "Synthetic Author 4.2",
+      "date": "2026-02-16T12:00:00Z",
+      "hash": "617e01db03b6874a6369174123059c3f0b1036eb",
+      "message": "data-pipeline: synthetic commit 2.2",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.3@example.invalid",
+      "author_name": "Synthetic Author 4.3",
+      "date": "2026-02-03T12:00:00Z",
+      "hash": "78525774e5fadff768067a9ac188d0e8e8fd11fc",
+      "message": "data-pipeline: synthetic commit 2.3",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.1@example.invalid",
+      "author_name": "Synthetic Author 4.1",
+      "date": "2026-03-03T12:00:00Z",
+      "hash": "c132f183349dfd6967fabda2a59150513636c2d2",
+      "message": "data-pipeline: synthetic commit 3.1",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.2@example.invalid",
+      "author_name": "Synthetic Author 4.2",
+      "date": "2026-03-01T12:00:00Z",
+      "hash": "7020a4dc6140a307daa963bc3dd3b2580b3a2262",
+      "message": "data-pipeline: synthetic commit 3.2",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.1@example.invalid",
+      "author_name": "Synthetic Author 4.1",
+      "date": "2026-04-19T12:00:00Z",
+      "hash": "76e07c3c284343206524c3c606bfca24beeb93ab",
+      "message": "data-pipeline: synthetic commit 4.1",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.2@example.invalid",
+      "author_name": "Synthetic Author 4.2",
+      "date": "2026-04-27T12:00:00Z",
+      "hash": "381a6b0fc70d462c38685bcb3aefdd816beb101f",
+      "message": "data-pipeline: synthetic commit 4.2",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.3@example.invalid",
+      "author_name": "Synthetic Author 4.3",
+      "date": "2026-04-27T12:00:00Z",
+      "hash": "8943d64373a406010e2596ecea923e04b2e4a88d",
+      "message": "data-pipeline: synthetic commit 4.3",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.1@example.invalid",
+      "author_name": "Synthetic Author 4.1",
+      "date": "2026-05-08T12:00:00Z",
+      "hash": "ab93bbb8dbdbee0c917d7a723395359870a0cc21",
+      "message": "data-pipeline: synthetic commit 5.1",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.2@example.invalid",
+      "author_name": "Synthetic Author 4.2",
+      "date": "2026-05-01T12:00:00Z",
+      "hash": "58b8ef57a411e3a9eb9909faf52914d6227d9430",
+      "message": "data-pipeline: synthetic commit 5.2",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.1@example.invalid",
+      "author_name": "Synthetic Author 4.1",
+      "date": "2026-06-11T12:00:00Z",
+      "hash": "2ea7a39e736e5b9ce85f6c2f3ddab48dc1367786",
+      "message": "data-pipeline: synthetic commit 6.1",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.2@example.invalid",
+      "author_name": "Synthetic Author 4.2",
+      "date": "2026-06-16T12:00:00Z",
+      "hash": "28fc6cc0ea8d78ad89105c88ed09ccb9c3145bc3",
+      "message": "data-pipeline: synthetic commit 6.2",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.1@example.invalid",
+      "author_name": "Synthetic Author 4.1",
+      "date": "2026-07-26T12:00:00Z",
+      "hash": "0887c8cb8424c25b34cc2d85b307926d09297068",
+      "message": "data-pipeline: synthetic commit 7.1",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.2@example.invalid",
+      "author_name": "Synthetic Author 4.2",
+      "date": "2026-07-05T12:00:00Z",
+      "hash": "a4191518ee02b0c5f385c0e3e7234ca8c9311f65",
+      "message": "data-pipeline: synthetic commit 7.2",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.1@example.invalid",
+      "author_name": "Synthetic Author 4.1",
+      "date": "2026-08-18T12:00:00Z",
+      "hash": "e14a4f36f337b757fade4478cc6547e17252c6bb",
+      "message": "data-pipeline: synthetic commit 8.1",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.2@example.invalid",
+      "author_name": "Synthetic Author 4.2",
+      "date": "2026-08-03T12:00:00Z",
+      "hash": "a493dce02ee058a5f0980961246dba699b635b84",
+      "message": "data-pipeline: synthetic commit 8.2",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.1@example.invalid",
+      "author_name": "Synthetic Author 4.1",
+      "date": "2026-09-12T12:00:00Z",
+      "hash": "111d50cc05c7bc8059969019d5b6d400c7625334",
+      "message": "data-pipeline: synthetic commit 9.1",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.2@example.invalid",
+      "author_name": "Synthetic Author 4.2",
+      "date": "2026-09-27T12:00:00Z",
+      "hash": "f1975cbea7c5af745d82ec05d834d9353177aefa",
+      "message": "data-pipeline: synthetic commit 9.2",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.3@example.invalid",
+      "author_name": "Synthetic Author 4.3",
+      "date": "2026-09-17T12:00:00Z",
+      "hash": "c38d8c60db8813cebfdd24b82b9d67eedddb37e3",
+      "message": "data-pipeline: synthetic commit 9.3",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.4@example.invalid",
+      "author_name": "Synthetic Author 4.4",
+      "date": "2026-09-16T12:00:00Z",
+      "hash": "df76066512b66ca0b1aab251ff761c596875d69b",
+      "message": "data-pipeline: synthetic commit 9.4",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.1@example.invalid",
+      "author_name": "Synthetic Author 4.1",
+      "date": "2026-10-09T12:00:00Z",
+      "hash": "f931e46402ccd7c4dc56902142f60e5558f2b129",
+      "message": "data-pipeline: synthetic commit 10.1",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.2@example.invalid",
+      "author_name": "Synthetic Author 4.2",
+      "date": "2026-10-20T12:00:00Z",
+      "hash": "c5753faff0b5f80b9c03e85639501006943874f4",
+      "message": "data-pipeline: synthetic commit 10.2",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.3@example.invalid",
+      "author_name": "Synthetic Author 4.3",
+      "date": "2026-10-16T12:00:00Z",
+      "hash": "365b5c3ea80dbd32ca1d5319c6a70e79cface5c0",
+      "message": "data-pipeline: synthetic commit 10.3",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.1@example.invalid",
+      "author_name": "Synthetic Author 4.1",
+      "date": "2026-11-14T12:00:00Z",
+      "hash": "3dd4ff1603ce96f502c0a73e937f0ba7b9b969ac",
+      "message": "data-pipeline: synthetic commit 11.1",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.2@example.invalid",
+      "author_name": "Synthetic Author 4.2",
+      "date": "2026-11-08T12:00:00Z",
+      "hash": "d26f34e2d550561c107fe93b2caa9f400f85aa22",
+      "message": "data-pipeline: synthetic commit 11.2",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.3@example.invalid",
+      "author_name": "Synthetic Author 4.3",
+      "date": "2026-11-25T12:00:00Z",
+      "hash": "25450c50662acac3c265374d6a1e70e03bf8cdc5",
+      "message": "data-pipeline: synthetic commit 11.3",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.1@example.invalid",
+      "author_name": "Synthetic Author 4.1",
+      "date": "2026-12-15T12:00:00Z",
+      "hash": "f4eafd68ea6f4623f5b4f7f0ad84f14d36a9ec38",
+      "message": "data-pipeline: synthetic commit 12.1",
+      "team": "data-pipeline"
+    },
+    {
+      "author_email": "synthetic-4.2@example.invalid",
+      "author_name": "Synthetic Author 4.2",
+      "date": "2026-12-17T12:00:00Z",
+      "hash": "fc61d76cfc8ad318d3c105d1402686d827c532be",
+      "message": "data-pipeline: synthetic commit 12.2",
+      "team": "data-pipeline"
+    }
+  ],
+  "seed": 42
+}

@@ -1,0 +1,1317 @@
+{
+  "issues": [
+    {
+      "created_at": "2026-01-22T09:00:00Z",
+      "key": "PLAT-1000",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Platform task 1.1",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-01-18T09:00:00Z",
+      "key": "PLAT-1001",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Platform task 1.2",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-01-23T09:00:00Z",
+      "key": "PLAT-1002",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Platform task 1.3",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-02-26T09:00:00Z",
+      "key": "PLAT-1010",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Platform task 2.1",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-02-18T09:00:00Z",
+      "key": "PLAT-1011",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Platform task 2.2",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-02-08T09:00:00Z",
+      "key": "PLAT-1012",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Platform task 2.3",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-03-04T09:00:00Z",
+      "key": "PLAT-1020",
+      "priority": "High",
+      "status": "To Do",
+      "summary": "Platform task 3.1",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-03-17T09:00:00Z",
+      "key": "PLAT-1021",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Platform task 3.2",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-03-08T09:00:00Z",
+      "key": "PLAT-1022",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Platform task 3.3",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-04-20T09:00:00Z",
+      "key": "PLAT-1030",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Platform task 4.1",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-04-23T09:00:00Z",
+      "key": "PLAT-1031",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Platform task 4.2",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-04-14T09:00:00Z",
+      "key": "PLAT-1032",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Platform task 4.3",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-05-03T09:00:00Z",
+      "key": "PLAT-1040",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Platform task 5.1",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-05-03T09:00:00Z",
+      "key": "PLAT-1041",
+      "priority": "High",
+      "status": "To Do",
+      "summary": "Platform task 5.2",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-05-25T09:00:00Z",
+      "key": "PLAT-1042",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Platform task 5.3",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-05-23T09:00:00Z",
+      "key": "PLAT-1043",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Platform task 5.4",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-05-25T09:00:00Z",
+      "key": "PLAT-1044",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Platform task 5.5",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-06-27T09:00:00Z",
+      "key": "PLAT-1050",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Platform task 6.1",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-06-13T09:00:00Z",
+      "key": "PLAT-1051",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Platform task 6.2",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-06-19T09:00:00Z",
+      "key": "PLAT-1052",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Platform task 6.3",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-06-08T09:00:00Z",
+      "key": "PLAT-1053",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Platform task 6.4",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-07-05T09:00:00Z",
+      "key": "PLAT-1060",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Platform task 7.1",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-07-09T09:00:00Z",
+      "key": "PLAT-1061",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Platform task 7.2",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-07-19T09:00:00Z",
+      "key": "PLAT-1062",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Platform task 7.3",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-08-04T09:00:00Z",
+      "key": "PLAT-1070",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Platform task 8.1",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-08-18T09:00:00Z",
+      "key": "PLAT-1071",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Platform task 8.2",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-08-20T09:00:00Z",
+      "key": "PLAT-1072",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Platform task 8.3",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-08-15T09:00:00Z",
+      "key": "PLAT-1073",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Platform task 8.4",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-09-16T09:00:00Z",
+      "key": "PLAT-1080",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Platform task 9.1",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-09-19T09:00:00Z",
+      "key": "PLAT-1081",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Platform task 9.2",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-10-21T09:00:00Z",
+      "key": "PLAT-1090",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Platform task 10.1",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-10-20T09:00:00Z",
+      "key": "PLAT-1091",
+      "priority": "High",
+      "status": "To Do",
+      "summary": "Platform task 10.2",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-10-25T09:00:00Z",
+      "key": "PLAT-1092",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Platform task 10.3",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-10-18T09:00:00Z",
+      "key": "PLAT-1093",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Platform task 10.4",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-11-20T09:00:00Z",
+      "key": "PLAT-1100",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Platform task 11.1",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-11-26T09:00:00Z",
+      "key": "PLAT-1101",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Platform task 11.2",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-11-22T09:00:00Z",
+      "key": "PLAT-1102",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Platform task 11.3",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-11-04T09:00:00Z",
+      "key": "PLAT-1103",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Platform task 11.4",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-12-13T09:00:00Z",
+      "key": "PLAT-1110",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Platform task 12.1",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-12-12T09:00:00Z",
+      "key": "PLAT-1111",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Platform task 12.2",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-12-13T09:00:00Z",
+      "key": "PLAT-1112",
+      "priority": "High",
+      "status": "To Do",
+      "summary": "Platform task 12.3",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-12-01T09:00:00Z",
+      "key": "PLAT-1113",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Platform task 12.4",
+      "team": "platform"
+    },
+    {
+      "created_at": "2026-01-03T09:00:00Z",
+      "key": "APIGW-1000",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Api Gateway task 1.1",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-01-01T09:00:00Z",
+      "key": "APIGW-1001",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Api Gateway task 1.2",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-01-18T09:00:00Z",
+      "key": "APIGW-1002",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Api Gateway task 1.3",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-01-19T09:00:00Z",
+      "key": "APIGW-1003",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Api Gateway task 1.4",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-01-01T09:00:00Z",
+      "key": "APIGW-1004",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Api Gateway task 1.5",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-02-05T09:00:00Z",
+      "key": "APIGW-1010",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Api Gateway task 2.1",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-02-17T09:00:00Z",
+      "key": "APIGW-1011",
+      "priority": "High",
+      "status": "To Do",
+      "summary": "Api Gateway task 2.2",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-03-15T09:00:00Z",
+      "key": "APIGW-1020",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Api Gateway task 3.1",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-03-23T09:00:00Z",
+      "key": "APIGW-1021",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Api Gateway task 3.2",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-03-22T09:00:00Z",
+      "key": "APIGW-1022",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Api Gateway task 3.3",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-03-06T09:00:00Z",
+      "key": "APIGW-1023",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Api Gateway task 3.4",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-04-13T09:00:00Z",
+      "key": "APIGW-1030",
+      "priority": "High",
+      "status": "To Do",
+      "summary": "Api Gateway task 4.1",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-04-05T09:00:00Z",
+      "key": "APIGW-1031",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Api Gateway task 4.2",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-05-15T09:00:00Z",
+      "key": "APIGW-1040",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Api Gateway task 5.1",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-05-18T09:00:00Z",
+      "key": "APIGW-1041",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Api Gateway task 5.2",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-05-05T09:00:00Z",
+      "key": "APIGW-1042",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Api Gateway task 5.3",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-06-12T09:00:00Z",
+      "key": "APIGW-1050",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Api Gateway task 6.1",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-06-11T09:00:00Z",
+      "key": "APIGW-1051",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Api Gateway task 6.2",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-07-16T09:00:00Z",
+      "key": "APIGW-1060",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Api Gateway task 7.1",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-07-15T09:00:00Z",
+      "key": "APIGW-1061",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Api Gateway task 7.2",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-08-25T09:00:00Z",
+      "key": "APIGW-1070",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Api Gateway task 8.1",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-08-20T09:00:00Z",
+      "key": "APIGW-1071",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Api Gateway task 8.2",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-08-22T09:00:00Z",
+      "key": "APIGW-1072",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Api Gateway task 8.3",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-08-15T09:00:00Z",
+      "key": "APIGW-1073",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Api Gateway task 8.4",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-09-11T09:00:00Z",
+      "key": "APIGW-1080",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Api Gateway task 9.1",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-09-07T09:00:00Z",
+      "key": "APIGW-1081",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Api Gateway task 9.2",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-09-04T09:00:00Z",
+      "key": "APIGW-1082",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Api Gateway task 9.3",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-09-14T09:00:00Z",
+      "key": "APIGW-1083",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Api Gateway task 9.4",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-10-27T09:00:00Z",
+      "key": "APIGW-1090",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Api Gateway task 10.1",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-10-06T09:00:00Z",
+      "key": "APIGW-1091",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Api Gateway task 10.2",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-10-27T09:00:00Z",
+      "key": "APIGW-1092",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Api Gateway task 10.3",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-11-18T09:00:00Z",
+      "key": "APIGW-1100",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Api Gateway task 11.1",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-11-08T09:00:00Z",
+      "key": "APIGW-1101",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Api Gateway task 11.2",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-11-27T09:00:00Z",
+      "key": "APIGW-1102",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Api Gateway task 11.3",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-11-14T09:00:00Z",
+      "key": "APIGW-1103",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Api Gateway task 11.4",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-11-08T09:00:00Z",
+      "key": "APIGW-1104",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Api Gateway task 11.5",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-12-15T09:00:00Z",
+      "key": "APIGW-1110",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Api Gateway task 12.1",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-12-26T09:00:00Z",
+      "key": "APIGW-1111",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Api Gateway task 12.2",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-12-14T09:00:00Z",
+      "key": "APIGW-1112",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Api Gateway task 12.3",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-12-19T09:00:00Z",
+      "key": "APIGW-1113",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Api Gateway task 12.4",
+      "team": "api-gateway"
+    },
+    {
+      "created_at": "2026-01-06T09:00:00Z",
+      "key": "WEBFE-1000",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Web Frontend task 1.1",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-01-17T09:00:00Z",
+      "key": "WEBFE-1001",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Web Frontend task 1.2",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-02-27T09:00:00Z",
+      "key": "WEBFE-1010",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Web Frontend task 2.1",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-02-13T09:00:00Z",
+      "key": "WEBFE-1011",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Web Frontend task 2.2",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-02-04T09:00:00Z",
+      "key": "WEBFE-1012",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Web Frontend task 2.3",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-02-22T09:00:00Z",
+      "key": "WEBFE-1013",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Web Frontend task 2.4",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-03-21T09:00:00Z",
+      "key": "WEBFE-1020",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Web Frontend task 3.1",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-03-24T09:00:00Z",
+      "key": "WEBFE-1021",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Web Frontend task 3.2",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-03-13T09:00:00Z",
+      "key": "WEBFE-1022",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Web Frontend task 3.3",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-04-07T09:00:00Z",
+      "key": "WEBFE-1030",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Web Frontend task 4.1",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-04-11T09:00:00Z",
+      "key": "WEBFE-1031",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Web Frontend task 4.2",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-04-10T09:00:00Z",
+      "key": "WEBFE-1032",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Web Frontend task 4.3",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-04-19T09:00:00Z",
+      "key": "WEBFE-1033",
+      "priority": "High",
+      "status": "To Do",
+      "summary": "Web Frontend task 4.4",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-04-18T09:00:00Z",
+      "key": "WEBFE-1034",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Web Frontend task 4.5",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-05-19T09:00:00Z",
+      "key": "WEBFE-1040",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Web Frontend task 5.1",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-05-12T09:00:00Z",
+      "key": "WEBFE-1041",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Web Frontend task 5.2",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-05-10T09:00:00Z",
+      "key": "WEBFE-1042",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Web Frontend task 5.3",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-05-25T09:00:00Z",
+      "key": "WEBFE-1043",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Web Frontend task 5.4",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-06-20T09:00:00Z",
+      "key": "WEBFE-1050",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Web Frontend task 6.1",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-06-15T09:00:00Z",
+      "key": "WEBFE-1051",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Web Frontend task 6.2",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-06-09T09:00:00Z",
+      "key": "WEBFE-1052",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Web Frontend task 6.3",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-06-15T09:00:00Z",
+      "key": "WEBFE-1053",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Web Frontend task 6.4",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-07-04T09:00:00Z",
+      "key": "WEBFE-1060",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Web Frontend task 7.1",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-07-03T09:00:00Z",
+      "key": "WEBFE-1061",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Web Frontend task 7.2",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-08-21T09:00:00Z",
+      "key": "WEBFE-1070",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Web Frontend task 8.1",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-08-27T09:00:00Z",
+      "key": "WEBFE-1071",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Web Frontend task 8.2",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-08-25T09:00:00Z",
+      "key": "WEBFE-1072",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Web Frontend task 8.3",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-08-16T09:00:00Z",
+      "key": "WEBFE-1073",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Web Frontend task 8.4",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-08-25T09:00:00Z",
+      "key": "WEBFE-1074",
+      "priority": "High",
+      "status": "To Do",
+      "summary": "Web Frontend task 8.5",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-09-10T09:00:00Z",
+      "key": "WEBFE-1080",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Web Frontend task 9.1",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-09-08T09:00:00Z",
+      "key": "WEBFE-1081",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Web Frontend task 9.2",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-09-07T09:00:00Z",
+      "key": "WEBFE-1082",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Web Frontend task 9.3",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-10-14T09:00:00Z",
+      "key": "WEBFE-1090",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Web Frontend task 10.1",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-10-04T09:00:00Z",
+      "key": "WEBFE-1091",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Web Frontend task 10.2",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-10-26T09:00:00Z",
+      "key": "WEBFE-1092",
+      "priority": "High",
+      "status": "To Do",
+      "summary": "Web Frontend task 10.3",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-11-14T09:00:00Z",
+      "key": "WEBFE-1100",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Web Frontend task 11.1",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-11-12T09:00:00Z",
+      "key": "WEBFE-1101",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Web Frontend task 11.2",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-12-15T09:00:00Z",
+      "key": "WEBFE-1110",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Web Frontend task 12.1",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-12-23T09:00:00Z",
+      "key": "WEBFE-1111",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Web Frontend task 12.2",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-12-07T09:00:00Z",
+      "key": "WEBFE-1112",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Web Frontend task 12.3",
+      "team": "web-frontend"
+    },
+    {
+      "created_at": "2026-01-13T09:00:00Z",
+      "key": "DATAP-1000",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Data Pipeline task 1.1",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-01-06T09:00:00Z",
+      "key": "DATAP-1001",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Data Pipeline task 1.2",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-01-02T09:00:00Z",
+      "key": "DATAP-1002",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Data Pipeline task 1.3",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-02-03T09:00:00Z",
+      "key": "DATAP-1010",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 2.1",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-02-16T09:00:00Z",
+      "key": "DATAP-1011",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 2.2",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-02-14T09:00:00Z",
+      "key": "DATAP-1012",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Data Pipeline task 2.3",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-02-24T09:00:00Z",
+      "key": "DATAP-1013",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Data Pipeline task 2.4",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-03-05T09:00:00Z",
+      "key": "DATAP-1020",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Data Pipeline task 3.1",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-03-22T09:00:00Z",
+      "key": "DATAP-1021",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Data Pipeline task 3.2",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-03-09T09:00:00Z",
+      "key": "DATAP-1022",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Data Pipeline task 3.3",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-04-20T09:00:00Z",
+      "key": "DATAP-1030",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Data Pipeline task 4.1",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-04-09T09:00:00Z",
+      "key": "DATAP-1031",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Data Pipeline task 4.2",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-04-09T09:00:00Z",
+      "key": "DATAP-1032",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Data Pipeline task 4.3",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-04-04T09:00:00Z",
+      "key": "DATAP-1033",
+      "priority": "High",
+      "status": "To Do",
+      "summary": "Data Pipeline task 4.4",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-05-04T09:00:00Z",
+      "key": "DATAP-1040",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 5.1",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-05-03T09:00:00Z",
+      "key": "DATAP-1041",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 5.2",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-05-15T09:00:00Z",
+      "key": "DATAP-1042",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Data Pipeline task 5.3",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-05-05T09:00:00Z",
+      "key": "DATAP-1043",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Data Pipeline task 5.4",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-06-07T09:00:00Z",
+      "key": "DATAP-1050",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 6.1",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-06-23T09:00:00Z",
+      "key": "DATAP-1051",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Data Pipeline task 6.2",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-07-27T09:00:00Z",
+      "key": "DATAP-1060",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Data Pipeline task 7.1",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-07-25T09:00:00Z",
+      "key": "DATAP-1061",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Data Pipeline task 7.2",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-07-01T09:00:00Z",
+      "key": "DATAP-1062",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 7.3",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-08-10T09:00:00Z",
+      "key": "DATAP-1070",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 8.1",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-08-05T09:00:00Z",
+      "key": "DATAP-1071",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Data Pipeline task 8.2",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-08-25T09:00:00Z",
+      "key": "DATAP-1072",
+      "priority": "Low",
+      "status": "Done",
+      "summary": "Data Pipeline task 8.3",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-08-25T09:00:00Z",
+      "key": "DATAP-1073",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Data Pipeline task 8.4",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-09-15T09:00:00Z",
+      "key": "DATAP-1080",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 9.1",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-09-16T09:00:00Z",
+      "key": "DATAP-1081",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Data Pipeline task 9.2",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-09-22T09:00:00Z",
+      "key": "DATAP-1082",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 9.3",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-09-24T09:00:00Z",
+      "key": "DATAP-1083",
+      "priority": "High",
+      "status": "Done",
+      "summary": "Data Pipeline task 9.4",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-10-01T09:00:00Z",
+      "key": "DATAP-1090",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 10.1",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-10-26T09:00:00Z",
+      "key": "DATAP-1091",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 10.2",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-10-02T09:00:00Z",
+      "key": "DATAP-1092",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 10.3",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-10-11T09:00:00Z",
+      "key": "DATAP-1093",
+      "priority": "Medium",
+      "status": "To Do",
+      "summary": "Data Pipeline task 10.4",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-11-13T09:00:00Z",
+      "key": "DATAP-1100",
+      "priority": "Low",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 11.1",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-11-06T09:00:00Z",
+      "key": "DATAP-1101",
+      "priority": "High",
+      "status": "To Do",
+      "summary": "Data Pipeline task 11.2",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-11-02T09:00:00Z",
+      "key": "DATAP-1102",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 11.3",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-11-08T09:00:00Z",
+      "key": "DATAP-1103",
+      "priority": "Medium",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 11.4",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-11-01T09:00:00Z",
+      "key": "DATAP-1104",
+      "priority": "Low",
+      "status": "To Do",
+      "summary": "Data Pipeline task 11.5",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-12-27T09:00:00Z",
+      "key": "DATAP-1110",
+      "priority": "Medium",
+      "status": "Done",
+      "summary": "Data Pipeline task 12.1",
+      "team": "data-pipeline"
+    },
+    {
+      "created_at": "2026-12-16T09:00:00Z",
+      "key": "DATAP-1111",
+      "priority": "High",
+      "status": "In Progress",
+      "summary": "Data Pipeline task 12.2",
+      "team": "data-pipeline"
+    }
+  ],
+  "seed": 42
+}

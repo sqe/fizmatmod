@@ -1,0 +1,313 @@
+{
+  "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+  ],
+  "rows": [
+    {
+      "actual_capacity": 15,
+      "month": "2026-01",
+      "planned_capacity": 17,
+      "team": "platform"
+    },
+    {
+      "actual_capacity": 16,
+      "month": "2026-02",
+      "planned_capacity": 17,
+      "team": "platform"
+    },
+    {
+      "actual_capacity": 16,
+      "month": "2026-03",
+      "planned_capacity": 17,
+      "team": "platform"
+    },
+    {
+      "actual_capacity": 17,
+      "month": "2026-04",
+      "planned_capacity": 17,
+      "team": "platform"
+    },
+    {
+      "actual_capacity": 17,
+      "month": "2026-05",
+      "planned_capacity": 17,
+      "team": "platform"
+    },
+    {
+      "actual_capacity": 17,
+      "month": "2026-06",
+      "planned_capacity": 17,
+      "team": "platform"
+    },
+    {
+      "actual_capacity": 16,
+      "month": "2026-07",
+      "planned_capacity": 17,
+      "team": "platform"
+    },
+    {
+      "actual_capacity": 17,
+      "month": "2026-08",
+      "planned_capacity": 17,
+      "team": "platform"
+    },
+    {
+      "actual_capacity": 9,
+      "month": "2026-09",
+      "planned_capacity": 17,
+      "team": "platform"
+    },
+    {
+      "actual_capacity": 17,
+      "month": "2026-10",
+      "planned_capacity": 17,
+      "team": "platform"
+    },
+    {
+      "actual_capacity": 17,
+      "month": "2026-11",
+      "planned_capacity": 17,
+      "team": "platform"
+    },
+    {
+      "actual_capacity": 15,
+      "month": "2026-12",
+      "planned_capacity": 17,
+      "team": "platform"
+    },
+    {
+      "actual_capacity": 13,
+      "month": "2026-01",
+      "planned_capacity": 13,
+      "team": "api-gateway"
+    },
+    {
+      "actual_capacity": 11,
+      "month": "2026-02",
+      "planned_capacity": 13,
+      "team": "api-gateway"
+    },
+    {
+      "actual_capacity": 12,
+      "month": "2026-03",
+      "planned_capacity": 13,
+      "team": "api-gateway"
+    },
+    {
+      "actual_capacity": 12,
+      "month": "2026-04",
+      "planned_capacity": 13,
+      "team": "api-gateway"
+    },
+    {
+      "actual_capacity": 11,
+      "month": "2026-05",
+      "planned_capacity": 13,
+      "team": "api-gateway"
+    },
+    {
+      "actual_capacity": 11,
+      "month": "2026-06",
+      "planned_capacity": 13,
+      "team": "api-gateway"
+    },
+    {
+      "actual_capacity": 12,
+      "month": "2026-07",
+      "planned_capacity": 13,
+      "team": "api-gateway"
+    },
+    {
+      "actual_capacity": 11,
+      "month": "2026-08",
+      "planned_capacity": 13,
+      "team": "api-gateway"
+    },
+    {
+      "actual_capacity": 7,
+      "month": "2026-09",
+      "planned_capacity": 13,
+      "team": "api-gateway"
+    },
+    {
+      "actual_capacity": 12,
+      "month": "2026-10",
+      "planned_capacity": 13,
+      "team": "api-gateway"
+    },
+    {
+      "actual_capacity": 12,
+      "month": "2026-11",
+      "planned_capacity": 13,
+      "team": "api-gateway"
+    },
+    {
+      "actual_capacity": 13,
+      "month": "2026-12",
+      "planned_capacity": 13,
+      "team": "api-gateway"
+    },
+    {
+      "actual_capacity": 19,
+      "month": "2026-01",
+      "planned_capacity": 22,
+      "team": "web-frontend"
+    },
+    {
+      "actual_capacity": 19,
+      "month": "2026-02",
+      "planned_capacity": 22,
+      "team": "web-frontend"
+    },
+    {
+      "actual_capacity": 21,
+      "month": "2026-03",
+      "planned_capacity": 22,
+      "team": "web-frontend"
+    },
+    {
+      "actual_capacity": 21,
+      "month": "2026-04",
+      "planned_capacity": 22,
+      "team": "web-frontend"
+    },
+    {
+      "actual_capacity": 23,
+      "month": "2026-05",
+      "planned_capacity": 22,
+      "team": "web-frontend"
+    },
+    {
+      "actual_capacity": 21,
+      "month": "2026-06",
+      "planned_capacity": 22,
+      "team": "web-frontend"
+    },
+    {
+      "actual_capacity": 19,
+      "month": "2026-07",
+      "planned_capacity": 22,
+      "team": "web-frontend"
+    },
+    {
+      "actual_capacity": 22,
+      "month": "2026-08",
+      "planned_capacity": 22,
+      "team": "web-frontend"
+    },
+    {
+      "actual_capacity": 12,
+      "month": "2026-09",
+      "planned_capacity": 22,
+      "team": "web-frontend"
+    },
+    {
+      "actual_capacity": 22,
+      "month": "2026-10",
+      "planned_capacity": 22,
+      "team": "web-frontend"
+    },
+    {
+      "actual_capacity": 21,
+      "month": "2026-11",
+      "planned_capacity": 22,
+      "team": "web-frontend"
+    },
+    {
+      "actual_capacity": 21,
+      "month": "2026-12",
+      "planned_capacity": 22,
+      "team": "web-frontend"
+    },
+    {
+      "actual_capacity": 11,
+      "month": "2026-01",
+      "planned_capacity": 11,
+      "team": "data-pipeline"
+    },
+    {
+      "actual_capacity": 10,
+      "month": "2026-02",
+      "planned_capacity": 11,
+      "team": "data-pipeline"
+    },
+    {
+      "actual_capacity": 10,
+      "month": "2026-03",
+      "planned_capacity": 11,
+      "team": "data-pipeline"
+    },
+    {
+      "actual_capacity": 11,
+      "month": "2026-04",
+      "planned_capacity": 11,
+      "team": "data-pipeline"
+    },
+    {
+      "actual_capacity": 11,
+      "month": "2026-05",
+      "planned_capacity": 11,
+      "team": "data-pipeline"
+    },
+    {
+      "actual_capacity": 10,
+      "month": "2026-06",
+      "planned_capacity": 11,
+      "team": "data-pipeline"
+    },
+    {
+      "actual_capacity": 11,
+      "month": "2026-07",
+      "planned_capacity": 11,
+      "team": "data-pipeline"
+    },
+    {
+      "actual_capacity": 10,
+      "month": "2026-08",
+      "planned_capacity": 11,
+      "team": "data-pipeline"
+    },
+    {
+      "actual_capacity": 6,
+      "month": "2026-09",
+      "planned_capacity": 11,
+      "team": "data-pipeline"
+    },
+    {
+      "actual_capacity": 11,
+      "month": "2026-10",
+      "planned_capacity": 11,
+      "team": "data-pipeline"
+    },
+    {
+      "actual_capacity": 10,
+      "month": "2026-11",
+      "planned_capacity": 11,
+      "team": "data-pipeline"
+    },
+    {
+      "actual_capacity": 11,
+      "month": "2026-12",
+      "planned_capacity": 11,
+      "team": "data-pipeline"
+    }
+  ],
+  "seed": 42,
+  "teams": [
+    "platform",
+    "api-gateway",
+    "web-frontend",
+    "data-pipeline"
+  ]
+}

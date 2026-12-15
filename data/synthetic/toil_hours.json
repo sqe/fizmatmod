@@ -1,0 +1,265 @@
+{
+  "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+  ],
+  "rows": [
+    {
+      "month": "2026-01",
+      "team": "platform",
+      "toil_hours": 133
+    },
+    {
+      "month": "2026-02",
+      "team": "platform",
+      "toil_hours": 133
+    },
+    {
+      "month": "2026-03",
+      "team": "platform",
+      "toil_hours": 130
+    },
+    {
+      "month": "2026-04",
+      "team": "platform",
+      "toil_hours": 111
+    },
+    {
+      "month": "2026-05",
+      "team": "platform",
+      "toil_hours": 148
+    },
+    {
+      "month": "2026-06",
+      "team": "platform",
+      "toil_hours": 114
+    },
+    {
+      "month": "2026-07",
+      "team": "platform",
+      "toil_hours": 459
+    },
+    {
+      "month": "2026-08",
+      "team": "platform",
+      "toil_hours": 136
+    },
+    {
+      "month": "2026-09",
+      "team": "platform",
+      "toil_hours": 148
+    },
+    {
+      "month": "2026-10",
+      "team": "platform",
+      "toil_hours": 137
+    },
+    {
+      "month": "2026-11",
+      "team": "platform",
+      "toil_hours": 123
+    },
+    {
+      "month": "2026-12",
+      "team": "platform",
+      "toil_hours": 145
+    },
+    {
+      "month": "2026-01",
+      "team": "api-gateway",
+      "toil_hours": 94
+    },
+    {
+      "month": "2026-02",
+      "team": "api-gateway",
+      "toil_hours": 99
+    },
+    {
+      "month": "2026-03",
+      "team": "api-gateway",
+      "toil_hours": 96
+    },
+    {
+      "month": "2026-04",
+      "team": "api-gateway",
+      "toil_hours": 94
+    },
+    {
+      "month": "2026-05",
+      "team": "api-gateway",
+      "toil_hours": 100
+    },
+    {
+      "month": "2026-06",
+      "team": "api-gateway",
+      "toil_hours": 111
+    },
+    {
+      "month": "2026-07",
+      "team": "api-gateway",
+      "toil_hours": 406
+    },
+    {
+      "month": "2026-08",
+      "team": "api-gateway",
+      "toil_hours": 104
+    },
+    {
+      "month": "2026-09",
+      "team": "api-gateway",
+      "toil_hours": 117
+    },
+    {
+      "month": "2026-10",
+      "team": "api-gateway",
+      "toil_hours": 119
+    },
+    {
+      "month": "2026-11",
+      "team": "api-gateway",
+      "toil_hours": 112
+    },
+    {
+      "month": "2026-12",
+      "team": "api-gateway",
+      "toil_hours": 128
+    },
+    {
+      "month": "2026-01",
+      "team": "web-frontend",
+      "toil_hours": 144
+    },
+    {
+      "month": "2026-02",
+      "team": "web-frontend",
+      "toil_hours": 143
+    },
+    {
+      "month": "2026-03",
+      "team": "web-frontend",
+      "toil_hours": 131
+    },
+    {
+      "month": "2026-04",
+      "team": "web-frontend",
+      "toil_hours": 127
+    },
+    {
+      "month": "2026-05",
+      "team": "web-frontend",
+      "toil_hours": 151
+    },
+    {
+      "month": "2026-06",
+      "team": "web-frontend",
+      "toil_hours": 143
+    },
+    {
+      "month": "2026-07",
+      "team": "web-frontend",
+      "toil_hours": 620
+    },
+    {
+      "month": "2026-08",
+      "team": "web-frontend",
+      "toil_hours": 168
+    },
+    {
+      "month": "2026-09",
+      "team": "web-frontend",
+      "toil_hours": 143
+    },
+    {
+      "month": "2026-10",
+      "team": "web-frontend",
+      "toil_hours": 168
+    },
+    {
+      "month": "2026-11",
+      "team": "web-frontend",
+      "toil_hours": 191
+    },
+    {
+      "month": "2026-12",
+      "team": "web-frontend",
+      "toil_hours": 154
+    },
+    {
+      "month": "2026-01",
+      "team": "data-pipeline",
+      "toil_hours": 86
+    },
+    {
+      "month": "2026-02",
+      "team": "data-pipeline",
+      "toil_hours": 88
+    },
+    {
+      "month": "2026-03",
+      "team": "data-pipeline",
+      "toil_hours": 77
+    },
+    {
+      "month": "2026-04",
+      "team": "data-pipeline",
+      "toil_hours": 76
+    },
+    {
+      "month": "2026-05",
+      "team": "data-pipeline",
+      "toil_hours": 81
+    },
+    {
+      "month": "2026-06",
+      "team": "data-pipeline",
+      "toil_hours": 75
+    },
+    {
+      "month": "2026-07",
+      "team": "data-pipeline",
+      "toil_hours": 323
+    },
+    {
+      "month": "2026-08",
+      "team": "data-pipeline",
+      "toil_hours": 97
+    },
+    {
+      "month": "2026-09",
+      "team": "data-pipeline",
+      "toil_hours": 90
+    },
+    {
+      "month": "2026-10",
+      "team": "data-pipeline",
+      "toil_hours": 107
+    },
+    {
+      "month": "2026-11",
+      "team": "data-pipeline",
+      "toil_hours": 100
+    },
+    {
+      "month": "2026-12",
+      "team": "data-pipeline",
+      "toil_hours": 100
+    }
+  ],
+  "seed": 42,
+  "teams": [
+    "platform",
+    "api-gateway",
+    "web-frontend",
+    "data-pipeline"
+  ]
+}
