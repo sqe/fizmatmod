@@ -4,7 +4,7 @@
 
 FizMatMod treats a software project as a deterministic, conservative dynamical system. Project metrics — deployments, toil hours, incidents, resource price, downtime minutes — are the **generalized coordinates** `q_i`; their rates of change, weighted by an organizational inertia (mass) `m_i`, are the **canonical momenta** `p_i = m_i · q̇_i`. The project's total "energy" is the **Hamiltonian** `H = T + V`, and its evolution follows **Hamilton's equations**. This turns project management from a reactive exercise into a predictive, optimizable discipline.
 
-> **Status:** research prototype + enterprise scaffold. The core solver, symplectic integrators, energy invariants, SQLite persistence and offline plugin adapters are implemented and tested. The full 1-year enterprise roadmap is in [`ROADMAP.md`](ROADMAP.md) — milestones marked **[scaffold]** are partially in place; milestones marked **[planned]** are future work.
+> **Status:** research prototype + enterprise scaffold. Sessions 1–3 (solver core, calibration, API & plugins) are implemented and tested. Sessions 4–6 — the nonlinear simulation engine (batched Ruth–Forest + operator splitting, seeded Monte Carlo ensembles) — are planned in [`ROADMAP.md`](ROADMAP.md); nothing here is claimed as complete that is not in the repository today.
 >
 > The formal, paper-style description of the model — motivation, derivation and worked examples — lives in [`rationale.md`](rationale.md) (the original project document, kept verbatim as the formal rationale for this framework).
 
@@ -96,23 +96,22 @@ tests/       pytest suite (core, calibration, API, plugins, data) — all offlin
 examples/    Headless figure reproduction (Agg backend)
 plots/       Generated figures from the original paper
 rationale.md Formal, paper-style description of the model (original project document)
-ROADMAP.md   1-year enterprise plan: 12 monthly epics × 3 milestones = 36 milestones
+ROADMAP.md   Session plan (Sessions 1–3 done; Sessions 4–6 = the new work)
 ```
 
 ---
 
 ## How the roadmap scales it into an enterprise system
 
-See [`ROADMAP.md`](ROADMAP.md) for the full 12-month plan. In brief:
+See [`ROADMAP.md`](ROADMAP.md) for the full session plan. In brief:
 
-| Months | Epic | Status |
-|--------|------|--------|
-| 1–2 | Symplectic integration core (Velocity Verlet, Ruth–Forest), conservation-law invariants, stiffness handling, SQLite/PostgreSQL persistence | [scaffold] — core solver + integrators + energy invariants + SQLite are implemented and tested |
-| 3–4 | Automated system identification & parameter calibration (least-squares + gradient-free) from historical event logs | [scaffold] — engine, telemetry mapping (M3.3), noise-robust fitting (M4.1) and identifiability (M4.2) implemented and tested; docs in `docs/calibration.md` |
-| 5–6 | High-throughput nonlinear simulation engine (vectorized batched Ruth–Forest + operator splitting, sub-50ms Monte Carlo ensembles, lock-free ring buffers, optional Rust crate) | [planned] |
-| 7–8 | Decoupled TrackerAdapter plugin SDK, schema normalization pipelines, offline deterministic adapters (git_local, jira_mock, linear_mock) | [scaffold] — contract + adapters implemented and tested; docs/contract tests planned |
-| 9–10 | Lightweight desktop & mobile-first PWA phase-space UI (Canvas/WebGL, energy contours, shockwave sliders, Playwright viewport emulation) | [planned] |
-| 11–12 | Enterprise multi-team portfolio coupling, scenario branching/diffing, burnout early-warning detectors, reproducible executive forecast exports | [planned] |
+| Sessions | Epic | Status |
+|----------|------|--------|
+| 1–3 | Solver core (Velocity Verlet, Ruth–Forest), calibration (least-squares + Nelder–Mead, identifiability), API & plugins | [done] — implemented and tested in the repo today |
+| 4–6 | **Nonlinear simulation engine** — batched Ruth–Forest + operator splitting for dissipation, seeded Monte Carlo ensembles (1000-member quarter in < 50 ms on one core) | [planned] — the new work; see Success bar below |
+| Later | Portfolio coupling (10 teams × 5 = 50 coupled coordinates under the same budget), then UI and exports | [planned] |
+
+**Success bar (new work):** (a) linear limit matches the exact eigenmode solution to ~1e-10 relative error; (b) nonlinear case (anharmonic wells + forcing) matches DOP853 (`rtol=1e-12, atol=1e-14`) to ~1e-8 over one quarter; (c) energy drift stays bounded over 10⁶ steps in the conservative limit; (d) seeded ensemble replays bit-identically; (e) 1000-member quarter (260 steps, `dt=0.05`) runs in under 50 ms on one core.
 
 ---
 
