@@ -93,9 +93,13 @@
 ## Month 5 — High-Throughput Simulation Engine (Vectorized Core)
 **Epic goal:** sub-50ms multi-quarter Monte Carlo perturbation ensembles.
 
+**Concrete definition of "high-throughput" (Session 4+):** one project = 5 coupled coordinates; one quarter = 13 weeks at `dt=0.05` → **260 steps**. The engine target is a **1000-member Monte Carlo ensemble** (each member = one full 5-coordinate trajectory over one quarter) completing in **< 50 ms on a single core** (4 cores, no GPU). Portfolio extension (Month 11): **10 teams × 5 coordinates = 50 coupled coordinates** over one quarter in < 50 ms on a single core.
+
+**Reference that proves the engine is right:** the model has a quadratic potential, so it is exactly solvable per eigenmode — diagonalize `K` (symmetric PSD) and each mode is a harmonic oscillator with `ω_i = √λ_i` and exact `q(t), p(t)`. The vectorized engine must match the exact analytic eigenmode solution to ~1e-10 relative error. Secondary checks: energy drift stays bounded (no linear growth) over 10⁶ steps, and a seeded Monte Carlo ensemble replays bit-identically (same seed → same output).
+
 ### M5.1 — Vectorized batch simulation (numpy)
 - **Deliverables:** `core/batch.py` — vectorized Ruth–Forest over an ensemble of initial conditions (shape `(N, n)`).
-- **Acceptance criteria:** 1000-member ensemble over one quarter (13 weeks) completes in < 50 ms on a single core; results match per-member scalar integration within tolerance.
+- **Acceptance criteria:** 1000-member ensemble over one quarter (13 weeks, `dt=0.05` → 260 steps) completes in < 50 ms on a single core; results match per-member scalar integration within tolerance and the exact analytic eigenmode solution to ~1e-10 relative error.
 - **Verification:** `pytest tests/test_batch.py` (offline); benchmark script prints wall-clock time.
 - **Status:** [planned].
 
@@ -128,7 +132,7 @@
 
 ### M6.3 — Sub-50ms multi-quarter Monte Carlo (acceptance gate)
 - **Deliverables:** acceptance test for the Month 5–6 performance target.
-- **Acceptance criteria:** 1000-member ensemble over one quarter completes in < 50 ms on the target hardware (4 cores, no GPU); documented with measured numbers.
+- **Acceptance criteria:** 1000-member ensemble over one quarter (13 weeks, `dt=0.05` → 260 steps) completes in < 50 ms on the target hardware (4 cores, no GPU); documented with measured numbers and proven against the exact analytic eigenmode solution (see Month 5).
 - **Verification:** `pytest tests/test_batch.py -k performance` (offline); benchmark output in `docs/benchmarks.md`.
 - **Status:** [planned] — depends on M5.1 and M6.1.
 
@@ -221,7 +225,7 @@
 
 ### M11.1 — Coupled-oscillator portfolio model (multi-team)
 - **Deliverables:** `core/portfolio.py` — coupled Hamiltonian system across teams (coupling matrix between team metrics); `core/portfolio.py::couple_teams`.
-- **Acceptance criteria:** the coupled system conserves total energy; coupling matrix is PSD; per-team trajectories match independent simulations when couplings are zero.
+- **Acceptance criteria:** 10 teams × 5 coordinates = 50 coupled coordinates over one quarter (260 steps) in < 50 ms on a single core; the coupled system conserves total energy; coupling matrix is PSD; per-team trajectories match independent simulations when couplings are zero.
 - **Verification:** `pytest tests/test_portfolio.py` (offline).
 - **Status:** [planned].
 

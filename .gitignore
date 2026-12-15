@@ -13,3 +13,5 @@ web/dist/
 playwright-report/
 test-results/
 .DS_Store
+# Generated artifact for intake upload — never commit
+fizmatmod-code.zip
