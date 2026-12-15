@@ -90,22 +90,27 @@
 - **Verification:** `pytest tests/test_api.py -k calibrate` (offline); `scripts/verify_offline.sh` step 2.
 - **Status:** [scaffold] — endpoint exists and is tested; hardening (validation, persistence listing) is partially done.
 
-## Month 5 — High-Throughput Simulation Engine (Vectorized Core)
-**Epic goal:** sub-50ms multi-quarter Monte Carlo perturbation ensembles.
+## Month 5 — High-Throughput Nonlinear Simulation Engine (Vectorized Core)
+**Epic goal:** sub-50ms multi-quarter Monte Carlo perturbation ensembles on a nonlinear (anharmonic + damped) Hamiltonian system.
 
 **Concrete definition of "high-throughput" (Session 4+):** one project = 5 coupled coordinates; one quarter = 13 weeks at `dt=0.05` → **260 steps**. The engine target is a **1000-member Monte Carlo ensemble** (each member = one full 5-coordinate trajectory over one quarter) completing in **< 50 ms on a single core** (4 cores, no GPU). Portfolio extension (Month 11): **10 teams × 5 coordinates = 50 coupled coordinates** over one quarter in < 50 ms on a single core.
 
-**Reference that proves the engine is right:** the model has a quadratic potential, so it is exactly solvable per eigenmode — diagonalize `K` (symmetric PSD) and each mode is a harmonic oscillator with `ω_i = √λ_i` and exact `q(t), p(t)`. The vectorized engine must match the exact analytic eigenmode solution to ~1e-10 relative error. Secondary checks: energy drift stays bounded (no linear growth) over 10⁶ steps, and a seeded Monte Carlo ensemble replays bit-identically (same seed → same output).
+**Hard problem (Sessions 4+):** the engine must integrate a *nonlinear* Hamiltonian — anharmonic wells (capacity saturation, quartic terms), deadline forcing (time-dependent drive) and dissipation — with a batched, vectorized symplectic scheme. The conservative part (anharmonic wells + forcing) is integrated with Ruth–Forest; the dissipative part is handled by operator splitting (Strang/Lie), so each member stays time-reversible in the conservative limit and energy error stays bounded.
 
-### M5.1 — Vectorized batch simulation (numpy)
-- **Deliverables:** `core/batch.py` — vectorized Ruth–Forest over an ensemble of initial conditions (shape `(N, n)`).
-- **Acceptance criteria:** 1000-member ensemble over one quarter (13 weeks, `dt=0.05` → 260 steps) completes in < 50 ms on a single core; results match per-member scalar integration within tolerance and the exact analytic eigenmode solution to ~1e-10 relative error.
+**Reference that proves the engine is right:**
+- *Linear limit (exact):* with anharmonic terms off, the model is quadratic — diagonalize `K` (symmetric PSD) and each mode is a harmonic oscillator with `ω_i = √λ_i` and exact `q(t), p(t)`. The vectorized engine must match the exact analytic eigenmode solution to ~1e-10 relative error.
+- *Nonlinear case (tight tolerance):* with anharmonic wells + forcing on, the engine must match a tight-tolerance DOP853 reference (`rtol=1e-12, atol=1e-14`) to ~1e-8 relative error over one quarter.
+- *Secondary checks:* energy drift stays bounded (no linear growth) over 10⁶ steps in the conservative limit; a seeded Monte Carlo ensemble replays bit-identically (same seed → same output).
+
+### M5.1 — Vectorized batch simulation, nonlinear extension (numpy)
+- **Deliverables:** `core/batch.py` — vectorized Ruth–Forest over an ensemble of initial conditions (shape `(N, n)`) for the nonlinear Hamiltonian; operator-splitting integrator for the dissipative part.
+- **Acceptance criteria:** 1000-member ensemble over one quarter (13 weeks, `dt=0.05` → 260 steps) completes in < 50 ms on a single core; matches per-member scalar integration within tolerance and the exact analytic eigenmode solution to ~1e-10 relative error in the linear limit; matches tight-tolerance DOP853 (`rtol=1e-12, atol=1e-14`) to ~1e-8 relative error in the nonlinear case.
 - **Verification:** `pytest tests/test_batch.py` (offline); benchmark script prints wall-clock time.
 - **Status:** [planned].
 
 ### M5.2 — Monte Carlo perturbation ensembles (burnout/instability scenarios)
 - **Deliverables:** `core/monte_carlo.py` — seeded perturbation of initial conditions and coupling constants; distribution of outcomes (energy drift, trajectory spread).
-- **Acceptance criteria:** ensemble statistics are reproducible (same seed → same output); energy drift distribution is bounded and reported.
+- **Acceptance criteria:** ensemble statistics are reproducible (same seed → bit-identical output); energy drift distribution is bounded and reported.
 - **Verification:** `pytest tests/test_monte_carlo.py` (offline); benchmark script prints wall-clock time.
 - **Status:** [planned].
 
@@ -132,7 +137,7 @@
 
 ### M6.3 — Sub-50ms multi-quarter Monte Carlo (acceptance gate)
 - **Deliverables:** acceptance test for the Month 5–6 performance target.
-- **Acceptance criteria:** 1000-member ensemble over one quarter (13 weeks, `dt=0.05` → 260 steps) completes in < 50 ms on the target hardware (4 cores, no GPU); documented with measured numbers and proven against the exact analytic eigenmode solution (see Month 5).
+- **Acceptance criteria:** 1000-member ensemble over one quarter (13 weeks, `dt=0.05` → 260 steps) completes in < 50 ms on the target hardware (4 cores, no GPU); documented with measured numbers and proven against the exact analytic eigenmode solution in the linear limit and tight-tolerance DOP853 (`rtol=1e-12, atol=1e-14`) in the nonlinear case (see Month 5).
 - **Verification:** `pytest tests/test_batch.py -k performance` (offline); benchmark output in `docs/benchmarks.md`.
 - **Status:** [planned] — depends on M5.1 and M6.1.
 

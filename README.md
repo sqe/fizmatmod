@@ -109,7 +109,7 @@ See [`ROADMAP.md`](ROADMAP.md) for the full 12-month plan. In brief:
 |--------|------|--------|
 | 1–2 | Symplectic integration core (Velocity Verlet, Ruth–Forest), conservation-law invariants, stiffness handling, SQLite/PostgreSQL persistence | [scaffold] — core solver + integrators + energy invariants + SQLite are implemented and tested |
 | 3–4 | Automated system identification & parameter calibration (least-squares + gradient-free) from historical event logs | [scaffold] — engine, telemetry mapping (M3.3), noise-robust fitting (M4.1) and identifiability (M4.2) implemented and tested; docs in `docs/calibration.md` |
-| 5–6 | High-throughput simulation engine (vectorized core, sub-50ms Monte Carlo ensembles, lock-free ring buffers, optional Rust crate) | [planned] |
+| 5–6 | High-throughput nonlinear simulation engine (vectorized batched Ruth–Forest + operator splitting, sub-50ms Monte Carlo ensembles, lock-free ring buffers, optional Rust crate) | [planned] |
 | 7–8 | Decoupled TrackerAdapter plugin SDK, schema normalization pipelines, offline deterministic adapters (git_local, jira_mock, linear_mock) | [scaffold] — contract + adapters implemented and tested; docs/contract tests planned |
 | 9–10 | Lightweight desktop & mobile-first PWA phase-space UI (Canvas/WebGL, energy contours, shockwave sliders, Playwright viewport emulation) | [planned] |
 | 11–12 | Enterprise multi-team portfolio coupling, scenario branching/diffing, burnout early-warning detectors, reproducible executive forecast exports | [planned] |
